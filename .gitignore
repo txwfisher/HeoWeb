@@ -3,3 +3,10 @@ ads.txt
 .DS_Store
 BingSiteAuth.xml
 5fa2203738f1c8a3f10fc7a2023ce026.txt
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
